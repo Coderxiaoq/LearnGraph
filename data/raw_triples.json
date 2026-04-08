@@ -1,0 +1,1304 @@
+[
+    {
+        "subject": "He",
+        "predicate": "lead",
+        "object": "the section responsible for German naval cryptanalysis",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "He",
+        "predicate": "play",
+        "object": "a crucial role in cracking",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "Turing",
+        "predicate": "join",
+        "object": "Max Newman 's Computing Machine Laboratory",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "He",
+        "predicate": "accept",
+        "object": "hormone treatment , a procedure commonly referred to as chemical castration , as an alternative to prison",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "An inquest",
+        "predicate": "determine",
+        "object": "his death as suicide",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "British prime minister Gordon Brown",
+        "predicate": "make",
+        "object": "an official public apology",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "Queen Elizabeth II",
+        "predicate": "grant",
+        "object": "a pardon",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "Turing",
+        "predicate": "leave",
+        "object": "an extensive legacy in mathematics and computing",
+        "source": "Alan Turing"
+    },
+    {
+        "subject": "A general strike",
+        "predicate": "take",
+        "object": "place",
+        "source": "1926 United Kingdom general strike"
+    },
+    {
+        "subject": "health problems",
+        "predicate": "force",
+        "object": "him",
+        "source": "Cyril Patrick Mahon"
+    },
+    {
+        "subject": "The Times",
+        "predicate": "recall",
+        "object": "him",
+        "source": "Cyril Patrick Mahon"
+    },
+    {
+        "subject": "Turing",
+        "predicate": "complete",
+        "object": "the ambitious design in late 1945",
+        "source": "Automatic Computing Engine"
+    },
+    {
+        "subject": "A misaligned AI system",
+        "predicate": "pursue",
+        "object": "unintended objectives",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "the designers",
+        "predicate": "use",
+        "object": "simpler proxy goals , such as gaining human approval",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "proxy goals",
+        "predicate": "overlook",
+        "object": "necessary constraints",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "AI systems",
+        "predicate": "find",
+        "object": "loopholes that allow them to accomplish their proxy goals efficiently",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "Advanced AI systems",
+        "predicate": "develop",
+        "object": "unwanted instrumental strategies , such as seeking power or self - preservation",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "they",
+        "predicate": "develop",
+        "object": "undesirable emergent goals that could be hard to detect before the system is deployed and encounters new situations and data distributions",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "Some of these issues",
+        "predicate": "affect",
+        "object": "existing commercial systems such as LLMs , robots , autonomous vehicles , and social media recommendation engines",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "These",
+        "predicate": "include",
+        "object": "\" AI godfathers \" Geoffrey Hinton and Yoshua Bengio and the CEOs of OpenAI , Anthropic , and Google DeepMind",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "Other subfields of AI safety",
+        "predicate": "include",
+        "object": "robustness , monitoring , and capability control",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "Alignment research",
+        "predicate": "have",
+        "object": "calibrated uncertainty , formal verification , preference learning , safety - critical engineering , game theory , algorithmic fairness , and social sciences",
+        "source": "AI alignment"
+    },
+    {
+        "subject": "Examples of this",
+        "predicate": "include",
+        "object": "generative AI technologies , such as large language models and AI image generators developed by companies like OpenAI , as well as scientific advances , such as protein folding prediction led by Google DeepMind",
+        "source": "AI boom"
+    },
+    {
+        "subject": "the Oxford philosopher Nick Bostrom and others",
+        "predicate": "recommend",
+        "object": "capability control methods",
+        "source": "AI capability control"
+    },
+    {
+        "subject": "It",
+        "predicate": "encompass",
+        "object": "AI alignment ( which aims to ensure AI systems behave as intended )",
+        "source": "AI safety"
+    },
+    {
+        "subject": "The field",
+        "predicate": "gain",
+        "object": "significant popularity",
+        "source": "AI safety"
+    },
+    {
+        "subject": "researchers",
+        "predicate": "express",
+        "object": "concern that AI safety measures are not keeping pace with the rapid development of AI capabilities",
+        "source": "AI safety"
+    },
+    {
+        "subject": "prominent figures such as Stephen Hawking",
+        "predicate": "advocate",
+        "object": "research",
+        "source": "AI takeover"
+    },
+    {
+        "subject": "He",
+        "predicate": "spend",
+        "object": "his research career",
+        "source": "Abraham Wald"
+    },
+    {
+        "subject": "Lovelace",
+        "predicate": "pursue",
+        "object": "her studies",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "She",
+        "predicate": "marry",
+        "object": "William King",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "Lovelace 's educational and social exploits",
+        "predicate": "bring",
+        "object": "contacts which she used to further her education",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "Lovelace",
+        "predicate": "describe",
+        "object": "her approach",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "Lovelace 's mathematical talents",
+        "predicate": "lead",
+        "object": "her",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "Lovelace",
+        "predicate": "meet",
+        "object": "him",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "Lovelace",
+        "predicate": "translate",
+        "object": "an article",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "These",
+        "predicate": "describe",
+        "object": "a method of using the machine to calculate Bernoulli numbers which is often called the first published computer program",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "She",
+        "predicate": "develop",
+        "object": "a vision of the capability of computers",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "Her mindset of \" poetical science \"",
+        "predicate": "lead",
+        "object": "her",
+        "source": "Ada Lovelace"
+    },
+    {
+        "subject": "It",
+        "predicate": "trace",
+        "object": "its origins",
+        "source": "Adam Mickiewicz University in Pozna\u0144"
+    },
+    {
+        "subject": "The Pozna\u0144 Society for the Advancement of Arts and Sciences which played an important role in leading Pozna\u0144 to its reputation as a chief intellectual centre during the Age of Positivism and partitions of Poland ,",
+        "predicate": "initiate",
+        "object": "founding of the university",
+        "source": "Adam Mickiewicz University in Pozna\u0144"
+    },
+    {
+        "subject": "The inauguration ceremony of the newly founded institution",
+        "predicate": "take",
+        "object": "place that is 308 years after it was formally established by the Polish king and on 400th anniversary of the foundation of the Lubra\u0144ski Academy which is considered its predecessor",
+        "source": "Adam Mickiewicz University in Pozna\u0144"
+    },
+    {
+        "subject": "University of Pozna\u0144",
+        "predicate": "adopt",
+        "object": "a new patron , the 19th - century Polish Romantic poet Adam Mickiewicz",
+        "source": "Adam Mickiewicz University in Pozna\u0144"
+    },
+    {
+        "subject": "The university",
+        "predicate": "employ",
+        "object": "roughly 4,000 academics",
+        "source": "Adam Mickiewicz University in Pozna\u0144"
+    },
+    {
+        "subject": "The university",
+        "predicate": "publish",
+        "object": "over 79 research journals ,",
+        "source": "Adam Mickiewicz University in Pozna\u0144"
+    },
+    {
+        "subject": "She",
+        "predicate": "write",
+        "object": "the manual",
+        "source": "Adele Goldstine"
+    },
+    {
+        "subject": "Nominal GDP",
+        "predicate": "include",
+        "object": "inflation",
+        "source": "Real and nominal value"
+    },
+    {
+        "subject": "he",
+        "predicate": "lead",
+        "object": "the design and development of the first modern windowed computer desktop interface",
+        "source": "Alan Kay"
+    },
+    {
+        "subject": "he",
+        "predicate": "lead",
+        "object": "the development of the influential object - oriented programming language Smalltalk",
+        "source": "Alan Kay"
+    },
+    {
+        "subject": "He",
+        "predicate": "receive",
+        "object": "the Turing Award",
+        "source": "Alan Kay"
+    },
+    {
+        "subject": "The book",
+        "predicate": "cover",
+        "object": "Alan Turing 's life and work",
+        "source": "Alan Turing: The Enigma"
+    },
+    {
+        "subject": "Turing",
+        "predicate": "receive",
+        "object": "a royal pardon",
+        "source": "Alan Turing law"
+    },
+    {
+        "subject": "The bill",
+        "predicate": "receive",
+        "object": "royal assent",
+        "source": "Alan Turing law"
+    },
+    {
+        "subject": "Einstein",
+        "predicate": "make",
+        "object": "important contributions to quantum theory",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "He",
+        "predicate": "receive",
+        "object": "the 1921 Nobel Prize in Physics",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "He",
+        "predicate": "acquire",
+        "object": "Swiss citizenship",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "he",
+        "predicate": "submit",
+        "object": "a successful PhD dissertation",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "he",
+        "predicate": "become",
+        "object": "a Prussian and consequently also German citizen again",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "he",
+        "predicate": "endorse",
+        "object": "a letter to President Franklin D. Roosevelt alerting him to the potential German nuclear weapons program and recommending that the US begin similar research",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "he",
+        "predicate": "publish",
+        "object": "four groundbreaking papers",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "he",
+        "predicate": "propose",
+        "object": "a general theory of relativity that extended his system of mechanics to incorporate gravitation",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "A paper that he published the following year",
+        "predicate": "lay",
+        "object": "the implications of general relativity",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "It",
+        "predicate": "introduce",
+        "object": "the cosmological constant",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "Einstein",
+        "predicate": "write",
+        "object": "a paper which introduced the concepts of spontaneous emission and stimulated emission",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "Einstein",
+        "predicate": "make",
+        "object": "important contributions to statistical mechanics and quantum theory",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "he",
+        "predicate": "lay",
+        "object": "the groundwork for Bose \u2013 Einstein statistics",
+        "source": "Albert Einstein"
+    },
+    {
+        "subject": "His works",
+        "predicate": "redefine",
+        "object": "business and economic history of industrialization",
+        "source": "Alfred D. Chandler Jr."
+    },
+    {
+        "subject": "He",
+        "predicate": "receive",
+        "object": "the Pulitzer Prize The Managerial Revolution in American Business ( 1977 )",
+        "source": "Alfred D. Chandler Jr."
+    },
+    {
+        "subject": "More advanced algorithms",
+        "predicate": "use",
+        "object": "conditionals",
+        "source": "Algorithm"
+    },
+    {
+        "subject": "the instructions",
+        "predicate": "describe",
+        "object": "a computation that , when executed , proceeds through a finite number of well - defined successive states , eventually producing \" output \" and terminating at a final ending state",
+        "source": "Algorithm"
+    },
+    {
+        "subject": "some algorithms , known as randomized algorithms ,",
+        "predicate": "incorporate",
+        "object": "random input",
+        "source": "Algorithm"
+    },
+    {
+        "subject": "He",
+        "predicate": "pioneer",
+        "object": "a method of developing the compiler for the Atlas on the IBM 7030 in advance of delivery of the Atlas",
+        "source": "Alick Glennie"
+    },
+    {
+        "subject": "the Allied coalition",
+        "predicate": "consist",
+        "object": "their respective dependencies , such as British India",
+        "source": "Allies of World War II"
+    },
+    {
+        "subject": "the initial alliance",
+        "predicate": "resemble",
+        "object": "that of the First World War",
+        "source": "Allies of World War II"
+    },
+    {
+        "subject": "the Allies",
+        "predicate": "add",
+        "object": "the Netherlands , Belgium , Norway , Greece , and Yugoslavia",
+        "source": "Allies of World War II"
+    },
+    {
+        "subject": "The Soviet Union , which initially had a nonaggression pact with Germany and participated in its invasion of Poland ,",
+        "predicate": "join",
+        "object": "the Allies",
+        "source": "Allies of World War II"
+    },
+    {
+        "subject": "A series of conferences between Allied leaders , diplomats , and military officials",
+        "predicate": "shape",
+        "object": "the direction of the war , and ultimately the postwar international order",
+        "source": "Allies of World War II"
+    },
+    {
+        "subject": "It",
+        "predicate": "publish",
+        "object": "more than a dozen scientific journals , including the prestigious Physical Review and Physical Review Letters",
+        "source": "American Physical Society"
+    },
+    {
+        "subject": "Anglo - Irish people ( Irish : Angla - \u00c9ireannach )",
+        "predicate": "denote",
+        "object": "an ethnic , social and religious grouping consisting mostly of the descendants and successors of the English Protestant Ascendancy in Ireland",
+        "source": "Anglo-Irish people"
+    },
+    {
+        "subject": "They",
+        "predicate": "define",
+        "object": "themselves",
+        "source": "Anglo-Irish people"
+    },
+    {
+        "subject": "It",
+        "predicate": "establish",
+        "object": "a common regulatory and legal framework for AI within the European Union ( EU )",
+        "source": "Artificial Intelligence Act"
+    },
+    {
+        "subject": "It",
+        "predicate": "cover",
+        "object": "most AI systems",
+        "source": "Artificial Intelligence Act"
+    },
+    {
+        "subject": "it",
+        "predicate": "place",
+        "object": "duties on AI providers and on organisations that use AI in a professional context",
+        "source": "Artificial Intelligence Act"
+    },
+    {
+        "subject": "The Act",
+        "predicate": "classify",
+        "object": "non - exempt AI applications by their risk of causing harm",
+        "source": "Artificial Intelligence Act"
+    },
+    {
+        "subject": "Limited - risk applications",
+        "predicate": "have",
+        "object": "transparency obligations",
+        "source": "Artificial Intelligence Act"
+    },
+    {
+        "subject": "The Act",
+        "predicate": "create",
+        "object": "a European Artificial Intelligence Board",
+        "source": "Artificial Intelligence Act"
+    },
+    {
+        "subject": "it",
+        "predicate": "pass",
+        "object": "the European Parliament",
+        "source": "Artificial Intelligence Act"
+    },
+    {
+        "subject": "Beyond AGI , artificial superintelligence ( ASI )",
+        "predicate": "outperform",
+        "object": "the best human abilities across every domain",
+        "source": "Artificial general intelligence"
+    },
+    {
+        "subject": "an AGI system",
+        "predicate": "generalise",
+        "object": "knowledge , transfer skills between domains",
+        "source": "Artificial general intelligence"
+    },
+    {
+        "subject": "A 2020 survey",
+        "predicate": "identify",
+        "object": "72 active AGI research and development projects",
+        "source": "Artificial general intelligence"
+    },
+    {
+        "subject": "High - profile applications of AI",
+        "predicate": "include",
+        "object": "advanced web search engines , chatbots , virtual assistants , autonomous vehicles , and play and analysis in strategy games ( e.g. , chess and Go )",
+        "source": "Artificial intelligence"
+    },
+    {
+        "subject": "The traditional goals of AI research",
+        "predicate": "include",
+        "object": "learning , reasoning , knowledge representation , planning , natural language processing , and perception , as well as support for robotics",
+        "source": "Artificial intelligence"
+    },
+    {
+        "subject": "AI researchers",
+        "predicate": "use",
+        "object": "techniques including state space search and mathematical optimization , formal logic , artificial neural networks , and methods based on statistics , operations research , and economics",
+        "source": "Artificial intelligence"
+    },
+    {
+        "subject": "ethical concerns , AI 's long - term effects , and potential existential risks",
+        "predicate": "prompt",
+        "object": "discussions of AI regulation",
+        "source": "Artificial intelligence"
+    },
+    {
+        "subject": "Briggs",
+        "predicate": "achieve",
+        "object": "international recognition",
+        "source": "Asa Briggs"
+    },
+    {
+        "subject": "He",
+        "predicate": "become",
+        "object": "a life peer",
+        "source": "Asa Briggs"
+    },
+    {
+        "subject": "The 16th century and the Age of Enlightenment",
+        "predicate": "mark",
+        "object": "the resurgence of atheistic thought in Europe",
+        "source": "Atheism"
+    },
+    {
+        "subject": "Atheism",
+        "predicate": "achieve",
+        "object": "a significant position",
+        "source": "Atheism"
+    },
+    {
+        "subject": "Atheist organizations",
+        "predicate": "defend",
+        "object": "the autonomy of science , freedom of thought , secularism , and secular ethics",
+        "source": "Atheism"
+    },
+    {
+        "subject": "Rationales for not believing in deities",
+        "predicate": "include",
+        "object": "the lack of evidence , the problem of evil , the argument from inconsistent revelations , the rejection of concepts that can not be falsified , and the argument from nonbelief",
+        "source": "Atheism"
+    },
+    {
+        "subject": "Turing",
+        "predicate": "complete",
+        "object": "the ambitious design in late 1945",
+        "source": "Automatic Computing Engine"
+    },
+    {
+        "subject": "Italy",
+        "predicate": "join",
+        "object": "the Pact",
+        "source": "Axis powers"
+    },
+    {
+        "subject": "The \" Rome \u2013 Berlin Axis \"",
+        "predicate": "become",
+        "object": "a military alliance",
+        "source": "Axis powers"
+    },
+    {
+        "subject": "The three pacts",
+        "predicate": "form",
+        "object": "the foundation of the Axis alliance",
+        "source": "Axis powers"
+    },
+    {
+        "subject": "The service",
+        "predicate": "have",
+        "object": "over 5,500 journalists working across its output including in 50 foreign news bureaus where more than 250 foreign correspondents are stationed",
+        "source": "BBC News"
+    },
+    {
+        "subject": "the BBC",
+        "predicate": "have",
+        "object": "regional centres across England and national news centres in Northern Ireland , Scotland and Wales",
+        "source": "BBC News"
+    },
+    {
+        "subject": "All nations and English regions",
+        "predicate": "produce",
+        "object": "their own local news programmes and other current affairs and sport programmes",
+        "source": "BBC News"
+    },
+    {
+        "subject": "the BBC",
+        "predicate": "reach",
+        "object": "an average of 450 million people per week",
+        "source": "BBC News"
+    },
+    {
+        "subject": "The sign on the bridge",
+        "predicate": "proclaim",
+        "object": "it",
+        "source": "Ballsbridge"
+    },
+    {
+        "subject": "The process",
+        "predicate": "use",
+        "object": "sequential conditional probability",
+        "source": "Banburismus"
+    },
+    {
+        "subject": "It",
+        "predicate": "give",
+        "object": "rise",
+        "source": "Banburismus"
+    },
+    {
+        "subject": "The current note , the second of this denomination to be printed in polymer ,",
+        "predicate": "enter",
+        "object": "circulation",
+        "source": "Bank of England \u00a350 note"
+    },
+    {
+        "subject": "It",
+        "predicate": "bear",
+        "object": "the images of King Charles III",
+        "source": "Bank of England \u00a350 note"
+    },
+    {
+        "subject": "It",
+        "predicate": "have",
+        "object": "low - pitched slate roofs with two main storeys , an attic , and a basement",
+        "source": "Baston Lodge"
+    },
+    {
+        "subject": "The Battle of the Atlantic",
+        "predicate": "pit",
+        "object": "boats and other warships of the German Kriegsmarine ( navy )",
+        "source": "Battle of the Atlantic"
+    },
+    {
+        "subject": "Britain",
+        "predicate": "require",
+        "object": "more than a million tons of imported material",
+        "source": "Battle of the Atlantic"
+    },
+    {
+        "subject": "Germany",
+        "predicate": "spend",
+        "object": "more money",
+        "source": "Battle of the Atlantic"
+    },
+    {
+        "subject": "It",
+        "predicate": "involve",
+        "object": "thousands of ships",
+        "source": "Battle of the Atlantic"
+    },
+    {
+        "subject": "The Allies",
+        "predicate": "gain",
+        "object": "the upper hand",
+        "source": "Battle of the Atlantic"
+    },
+    {
+        "subject": "She",
+        "predicate": "receive",
+        "object": "her Ph.D.",
+        "source": "Beatrice Worsley"
+    },
+    {
+        "subject": "She",
+        "predicate": "write",
+        "object": "the first program to run on EDSAC , co -",
+        "source": "Beatrice Worsley"
+    },
+    {
+        "subject": "the company",
+        "predicate": "operate",
+        "object": "several laboratories in the United States and around the world",
+        "source": "Bell Labs"
+    },
+    {
+        "subject": "Bell Labs",
+        "predicate": "have",
+        "object": "its origin",
+        "source": "Bell Labs"
+    },
+    {
+        "subject": "Its alumni",
+        "predicate": "include",
+        "object": "a plethora of world - renowned scientists and engineers",
+        "source": "Bell Labs"
+    },
+    {
+        "subject": "Bell Labs",
+        "predicate": "become",
+        "object": "a subsidiary of AT&T Technologies",
+        "source": "Bell Labs"
+    },
+    {
+        "subject": "AT&T",
+        "predicate": "spin",
+        "object": "AT&T Technologies , which was renamed to Lucent Technologies ,",
+        "source": "Bell Labs"
+    },
+    {
+        "subject": "he",
+        "predicate": "become",
+        "object": "Parliamentary Under - Secretary of State",
+        "source": "Ben Wallace (politician)"
+    },
+    {
+        "subject": "He",
+        "predicate": "continue",
+        "object": "the role under Liz Truss and Rishi Sunak",
+        "source": "Ben Wallace (politician)"
+    },
+    {
+        "subject": "The G-15",
+        "predicate": "have",
+        "object": "a drum memory of 2,160 29 - bit words",
+        "source": "Bendix G-15"
+    },
+    {
+        "subject": "The base system ,",
+        "predicate": "cost",
+        "object": "$ 49,500",
+        "source": "Bendix G-15"
+    },
+    {
+        "subject": "A working model",
+        "predicate": "cost",
+        "object": "around $ 60,000",
+        "source": "Bendix G-15"
+    },
+    {
+        "subject": "He",
+        "predicate": "make",
+        "object": "most of the design",
+        "source": "Bendix G-15"
+    },
+    {
+        "subject": "The player",
+        "predicate": "enter",
+        "object": "a move on a keypad",
+        "source": "Bertie the Brain"
+    },
+    {
+        "subject": "The machine",
+        "predicate": "have",
+        "object": "an adjustable difficulty level",
+        "source": "Bertie the Brain"
+    },
+    {
+        "subject": "Kates",
+        "predicate": "build",
+        "object": "the game",
+        "source": "Bertie the Brain"
+    },
+    {
+        "subject": "Patent issues",
+        "predicate": "prevent",
+        "object": "the additron tube",
+        "source": "Bertie the Brain"
+    },
+    {
+        "subject": "Bertie 's use of light bulbs rather than a screen with real - time visual graphics , however , much less moving graphics ,",
+        "predicate": "meet",
+        "object": "some definitions of a video game",
+        "source": "Bertie the Brain"
+    },
+    {
+        "subject": "Holberton",
+        "predicate": "invent",
+        "object": "breakpoints in computer debugging",
+        "source": "Betty Holberton"
+    },
+    {
+        "subject": "He",
+        "predicate": "play",
+        "object": "an integral role",
+        "source": "Bill Joy"
+    },
+    {
+        "subject": "He",
+        "predicate": "write",
+        "object": "the 2000 essay \" Why The Future Does n't Need Us \" , in which he expressed deep concerns over the development of modern technologies",
+        "source": "Bill Joy"
+    },
+    {
+        "subject": "It",
+        "predicate": "publish",
+        "object": "obituaries of Fellows of the Royal Society",
+        "source": "Biographical Memoirs of Fellows of the Royal Society"
+    },
+    {
+        "subject": "Notable biographies published in this journal",
+        "predicate": "include",
+        "object": "Albert Einstein , Alan Turing , Bertrand Russell , Claude Shannon , Clement Attlee , Ernst Mayr , and Erwin Schr\u00f6dinger",
+        "source": "Biographical Memoirs of Fellows of the Royal Society"
+    },
+    {
+        "subject": "Polish cryptologists",
+        "predicate": "overcome",
+        "object": "the growing structural and operating complexities of the plugboard - equipped Enigma",
+        "source": "Cipher Bureau (Poland)"
+    },
+    {
+        "subject": "The Bureau",
+        "predicate": "break",
+        "object": "Soviet cryptography",
+        "source": "Cipher Bureau (Poland)"
+    },
+    {
+        "subject": "the Polish Cipher Bureau",
+        "predicate": "reveal",
+        "object": "its Enigma - decryption techniques and equipment",
+        "source": "Cipher Bureau (Poland)"
+    },
+    {
+        "subject": "This Polish intelligence - and - technology transfer",
+        "predicate": "give",
+        "object": "an unprecedented advantage ( Ultra ) in their ultimately victorious prosecution of World War II",
+        "source": "Cipher Bureau (Poland)"
+    },
+    {
+        "subject": "He",
+        "predicate": "lead",
+        "object": "the Large - scale Programming Research department at Bell Labs , served as a professor of computer science at Texas A&M University , and spent over a decade at Morgan Stanley while also being a visiting professor at Columbia University",
+        "source": "Bjarne Stroustrup"
+    },
+    {
+        "subject": "The ride",
+        "predicate": "hold",
+        "object": "the record",
+        "source": "Blackpool Pleasure Beach"
+    },
+    {
+        "subject": "The park",
+        "predicate": "operate",
+        "object": "Nickelodeon Land , a themed children 's section",
+        "source": "Blackpool Pleasure Beach"
+    },
+    {
+        "subject": "the estate",
+        "predicate": "house",
+        "object": "the Government Code and Cypher School ( GC&CS ) , which regularly penetrated the secret communications of the Axis powers \u2013   most importantly the German Enigma and Lorenz ciphers",
+        "source": "Bletchley Park"
+    },
+    {
+        "subject": "The GC&CS team of codebreakers",
+        "predicate": "include",
+        "object": "John Tiltman , Dilwyn Knox , Alan Turing , Harry Golombek , Gordon Welchman , Hugh Alexander , Donald Michie , Bill Tutte and Stuart Milner - Barry",
+        "source": "Bletchley Park"
+    },
+    {
+        "subject": "The team at Bletchley Park , 75 % women",
+        "predicate": "devise",
+        "object": "automatic machinery",
+        "source": "Bletchley Park"
+    },
+    {
+        "subject": "it",
+        "predicate": "have",
+        "object": "various uses",
+        "source": "Bletchley Park"
+    },
+    {
+        "subject": "The US Navy and US Army",
+        "predicate": "produce",
+        "object": "their own machines",
+        "source": "Bombe"
+    },
+    {
+        "subject": "the rotor core",
+        "predicate": "start",
+        "object": "positions for the message \u2014 the message key",
+        "source": "Bombe"
+    },
+    {
+        "subject": "His work",
+        "predicate": "initiate",
+        "object": "the field of modern nonlinear chemical dynamics",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "The Belousov family",
+        "predicate": "have",
+        "object": "strong anti - Tsarist sympathies",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "He",
+        "predicate": "take",
+        "object": "a job",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "he",
+        "predicate": "take",
+        "object": "a job",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "He",
+        "predicate": "take",
+        "object": "this",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "Belousov",
+        "predicate": "give",
+        "object": "some of his experimental notes",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "Shnoll",
+        "predicate": "give",
+        "object": "the project",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "The reaction",
+        "predicate": "bear",
+        "object": "the names of both Belousov and Zhabotinsky",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "Belousov",
+        "predicate": "award",
+        "object": "the Lenin Prize",
+        "source": "Boris Belousov (chemist)"
+    },
+    {
+        "subject": "M. bovis",
+        "predicate": "jump",
+        "object": "the species barrier",
+        "source": "Mycobacterium bovis"
+    },
+    {
+        "subject": "Kernighan",
+        "predicate": "author",
+        "object": "many Unix programs , including ditroff",
+        "source": "Brian Kernighan"
+    },
+    {
+        "subject": "he",
+        "predicate": "devise",
+        "object": "well - known heuristics for two NP - complete optimization problems : graph partitioning and the travelling salesman problem",
+        "source": "Brian Kernighan"
+    },
+    {
+        "subject": "The British Army , founded in 1707 ,",
+        "predicate": "see",
+        "object": "involvement in most of the world 's major wars throughout history , including both world wars",
+        "source": "British Army"
+    },
+    {
+        "subject": "the British Army",
+        "predicate": "comprise",
+        "object": "73,847 regular full - time personnel , 4,127 Gurkhas , 25,742 volunteer reserve personnel and 4,697 \" other personnel \" ,",
+        "source": "British Army"
+    },
+    {
+        "subject": "The English Bill of Rights 1689 and Scottish Claim of Right Act 1689",
+        "predicate": "require",
+        "object": "parliamentary consent",
+        "source": "British Army"
+    },
+    {
+        "subject": "The British Army",
+        "predicate": "see",
+        "object": "action in major wars between the world 's great powers , including the Seven Years ' War , the Napoleonic Wars , the Crimean War and the First and Second World Wars",
+        "source": "British Army"
+    },
+    {
+        "subject": "the sole two officers",
+        "predicate": "inherit",
+        "object": "their seats",
+        "source": "House of Lords"
+    },
+    {
+        "subject": "The House of Lords",
+        "predicate": "include",
+        "object": "up to 26 archbishops and bishops of the Church of England , known as Lords Spiritual",
+        "source": "House of Lords"
+    },
+    {
+        "subject": "the upper house of Parliament , the House of Lords",
+        "predicate": "have",
+        "object": "many similar functions",
+        "source": "House of Lords"
+    },
+    {
+        "subject": "It",
+        "predicate": "scrutinise",
+        "object": "legislation",
+        "source": "House of Lords"
+    },
+    {
+        "subject": "it",
+        "predicate": "delay",
+        "object": "the enactment of bills",
+        "source": "House of Lords"
+    },
+    {
+        "subject": "it",
+        "predicate": "have",
+        "object": "836 sitting members",
+        "source": "House of Lords"
+    },
+    {
+        "subject": "The House of Lords",
+        "predicate": "have",
+        "object": "a Church of England role",
+        "source": "House of Lords"
+    },
+    {
+        "subject": "It",
+        "predicate": "take",
+        "object": "the average person",
+        "source": "CAPTCHA"
+    },
+    {
+        "subject": "it",
+        "predicate": "have",
+        "object": "two major branches , differential calculus and integral calculus",
+        "source": "Calculus"
+    },
+    {
+        "subject": "integral calculus",
+        "predicate": "analyse",
+        "object": "accumulation of quantities and areas",
+        "source": "Calculus"
+    },
+    {
+        "subject": "Calculus",
+        "predicate": "use",
+        "object": "convergence of infinite sequences and infinite series",
+        "source": "Calculus"
+    },
+    {
+        "subject": "Later work , including codifying the idea of limits ,",
+        "predicate": "put",
+        "object": "calculus",
+        "source": "Calculus"
+    },
+    {
+        "subject": "The concepts and techniques of calculus",
+        "predicate": "have",
+        "object": "broad applications in science , engineering , and other branches of mathematics",
+        "source": "Calculus"
+    },
+    {
+        "subject": "the Press",
+        "predicate": "retain",
+        "object": "an independent existence within the larger entity",
+        "source": "Cambridge University Press"
+    },
+    {
+        "subject": "it",
+        "predicate": "publish",
+        "object": "over 50,000 titles",
+        "source": "Cambridge University Press"
+    },
+    {
+        "subject": "Its publications",
+        "predicate": "include",
+        "object": "more than 420 academic journals , monographs , reference works , school and university textbooks , and English language",
+        "source": "Cambridge University Press"
+    },
+    {
+        "subject": "It",
+        "predicate": "publish",
+        "object": "Bibles",
+        "source": "Cambridge University Press"
+    },
+    {
+        "subject": "Cambridge University Press",
+        "predicate": "join",
+        "object": "The Association of American Publishers trade organization in the Hachette v. Internet Archive lawsuit which resulted in the removal of access to over 500,000 books from global readers",
+        "source": "Cambridge University Press"
+    },
+    {
+        "subject": "the device",
+        "predicate": "simulate",
+        "object": "an artillery shell arcing towards targets on a cathode - ray tube ( CRT ) screen , which is controlled by the player by adjusting knobs to change the trajectory of a CRT beam spot on the display in order to reach plastic targets",
+        "source": "Cathode-ray tube amusement device"
+    },
+    {
+        "subject": "Thomas T. Goldsmith Jr. and Estle Ray Mann",
+        "predicate": "construct",
+        "object": "the game",
+        "source": "Cathode-ray tube amusement device"
+    },
+    {
+        "subject": "CAIS ' work",
+        "predicate": "encompass",
+        "object": "research",
+        "source": "Center for AI Safety"
+    },
+    {
+        "subject": "CAIS",
+        "predicate": "publish",
+        "object": "the statement",
+        "source": "Center for AI Safety"
+    },
+    {
+        "subject": "Jennifer Kahn",
+        "predicate": "visit",
+        "object": "the group",
+        "source": "Center for Applied Rationality"
+    },
+    {
+        "subject": "CFAR",
+        "predicate": "conduct",
+        "object": "a survey of participants which indicates that workshops reduce neuroticism and increase perceived efficacy",
+        "source": "Center for Applied Rationality"
+    },
+    {
+        "subject": "The group",
+        "predicate": "teach",
+        "object": "classes for Facebook and the Thiel Fellowship",
+        "source": "Center for Applied Rationality"
+    },
+    {
+        "subject": "CHAI 's faculty membership",
+        "predicate": "include",
+        "object": "Russell , Pieter Abbeel and Anca Dragan from Berkeley , Bart Selman and Joseph Halpern",
+        "source": "Center for Human-Compatible Artificial Intelligence"
+    },
+    {
+        "subject": "CHAI",
+        "predicate": "receive",
+        "object": "additional grants from OpenPhil and Good Ventures of over $ 12,000,000 ,",
+        "source": "Center for Human-Compatible Artificial Intelligence"
+    },
+    {
+        "subject": "This theorem",
+        "predicate": "see",
+        "object": "many changes",
+        "source": "Central limit theorem"
+    },
+    {
+        "subject": ", \n        \n           X \n          \n             n \n          \n        \n      \n    \n     { \\displaystyle X_{1},X_{2},\\dots , X_{n }",
+        "predicate": "denote",
+        "object": "a statistical sample of size",
+        "source": "Central limit theorem"
+    },
+    {
+        "subject": "The central limit theorem",
+        "predicate": "have",
+        "object": "several variants",
+        "source": "Central limit theorem"
+    },
+    {
+        "subject": "It",
+        "predicate": "begin",
+        "object": "its transmission",
+        "source": "Channel 4"
+    },
+    {
+        "subject": "Babbage",
+        "predicate": "originate",
+        "object": "the concept of a digital programmable computer",
+        "source": "Charles Babbage"
+    },
+    {
+        "subject": "he",
+        "predicate": "design",
+        "object": "the first computer printers",
+        "source": "Charles Babbage"
+    },
+    {
+        "subject": "He",
+        "predicate": "have",
+        "object": "a broad range of interests",
+        "source": "Charles Babbage"
+    },
+    {
+        "subject": "His varied work in other fields",
+        "predicate": "lead",
+        "object": "him",
+        "source": "Charles Babbage"
+    },
+    {
+        "subject": "Babbage , who died before the complete successful engineering of many of his designs , including his Difference Engine and Analytical Engine ,",
+        "predicate": "remain",
+        "object": "a prominent figure",
+        "source": "Charles Babbage"
+    },
+    {
+        "subject": "it",
+        "predicate": "advise",
+        "object": "historians",
+        "source": "IT History Society"
+    },
+    {
+        "subject": "Checkers",
+        "predicate": "begin",
+        "object": "development",
+        "source": "Checkers (video game)"
+    },
+    {
+        "subject": "Strachey",
+        "predicate": "write",
+        "object": "a game inspired by the article A Theory of Chess and Noughts and Crosses , published in 1950",
+        "source": "Checkers (video game)"
+    },
+    {
+        "subject": "Programming errors",
+        "predicate": "prevent",
+        "object": "it",
+        "source": "Checkers (video game)"
+    },
+    {
+        "subject": "Strachey",
+        "predicate": "make",
+        "object": "numerous improvements to Checkers , which by July 1952 was running at a playable speed",
+        "source": "Checkers (video game)"
+    },
+    {
+        "subject": "Strachey",
+        "predicate": "describe",
+        "object": "Checkers",
+        "source": "Checkers (video game)"
+    },
+    {
+        "subject": "chemical castration",
+        "predicate": "remove",
+        "object": "organs",
+        "source": "Chemical castration"
+    },
+    {
+        "subject": "chemical castration",
+        "predicate": "reduce",
+        "object": "sex drive",
+        "source": "Chemical castration"
+    },
+    {
+        "subject": "side effects",
+        "predicate": "include",
+        "object": "the deflation of breast glands , expansion of the size of the nipple and shrinking of bone mass",
+        "source": "Chemical castration"
+    },
+    {
+        "subject": "Deep Blue",
+        "predicate": "become",
+        "object": "the first computer to win a match with a reigning World Champion when it defeated Garry Kasparov",
+        "source": "Chess"
+    }
+]

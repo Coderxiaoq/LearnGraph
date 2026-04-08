@@ -1,0 +1,4 @@
+OPENAI_API_KEY = "你的API密钥"
+TARGET_TOPIC = "Alan Turing"
+MAX_ARTICLES = 100
+DATA_PATH = "./data/"
